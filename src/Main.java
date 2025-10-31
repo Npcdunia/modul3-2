@@ -9,6 +9,8 @@ public class Main {
 
         int pilihan = getPilihan(database, input);
 
+
+        System.out.println("Game");
         System.out.println("\n=================================");
         System.out.println("      ⚔  STAT CHARA ⚔");
         System.out.println("=================================");
